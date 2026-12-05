@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Business contact details live in src/lib/business.ts — single place to edit phone/WhatsApp/email.
+- Catalog is static in src/lib/catalog.ts until a database is added; cart/wishlist persist in localStorage via src/lib/cart.tsx.
